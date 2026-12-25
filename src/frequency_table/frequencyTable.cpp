@@ -1,20 +1,18 @@
 #include "frequencyTable.hpp"
 
-int freq_init(FreqTable *table) {
-    if (table == nullptr) return -1;
-    *table = FreqTable{};
+int FreqTable::init(){
+    *this = FreqTable{};
     return 0;
 }
 
-void freq_add_buffer(FreqTable *table, const unsigned char *buf, std::size_t len) {
-    // TODO
+void FreqTable::add_buffer(const unsigned char *buf, std::size_t len){
+
 }
 
-int freq_count_file(FreqTable *table, std::FILE *file) {
-    // TODO
-    return 0;
+int FreqTable::count_file(std::FILE *file){
+
 }
 
-void freq_print(const FreqTable *table) {
-    // TODO
+void FreqTable::print() const{
+
 }
